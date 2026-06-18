@@ -1,0 +1,50 @@
+{"id": "rl_task_00011", "exec_reward": 0.9333333333333333, "all_cases_passed": false, "passed_cases": 14, "total_cases": 15}
+{"id": "rl_task_00035", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 11, "total_cases": 11}
+{"id": "rl_task_00002", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00017", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00038", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 15}
+{"id": "rl_task_00036", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00007", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00047", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00039", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00005", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00006", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00012", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 10, "total_cases": 10}
+{"id": "rl_task_00032", "exec_reward": 0.8888888888888888, "all_cases_passed": false, "passed_cases": 8, "total_cases": 9}
+{"id": "rl_task_00030", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00010", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 15}
+{"id": "rl_task_00019", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 14, "total_cases": 14}
+{"id": "rl_task_00000", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00016", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 15}
+{"id": "rl_task_00043", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 15}
+{"id": "rl_task_00048", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00021", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00013", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00033", "exec_reward": 0.4666666666666667, "all_cases_passed": false, "passed_cases": 7, "total_cases": 15}
+{"id": "rl_task_00015", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00025", "exec_reward": 0.25, "all_cases_passed": false, "passed_cases": 3, "total_cases": 12}
+{"id": "rl_task_00022", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00034", "exec_reward": 0.9230769230769231, "all_cases_passed": false, "passed_cases": 12, "total_cases": 13}
+{"id": "rl_task_00020", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 13, "total_cases": 13}
+{"id": "rl_task_00044", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 10, "total_cases": 10}
+{"id": "rl_task_00008", "exec_reward": 0.7333333333333333, "all_cases_passed": false, "passed_cases": 11, "total_cases": 15}
+{"id": "rl_task_00037", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 6, "total_cases": 6}
+{"id": "rl_task_00049", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00026", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 13, "total_cases": 13}
+{"id": "rl_task_00042", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 8, "total_cases": 8}
+{"id": "rl_task_00040", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00001", "exec_reward": 0.6428571428571429, "all_cases_passed": false, "passed_cases": 9, "total_cases": 14}
+{"id": "rl_task_00004", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00003", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00018", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid syntax (<unknown>, line 1)"}
+{"id": "rl_task_00046", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid syntax (<unknown>, line 1)"}
+{"id": "rl_task_00009", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid character '≤' (U+2264) (<unknown>, line 1)"}
+{"id": "rl_task_00023", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid syntax (<unknown>, line 1)"}
+{"id": "rl_task_00031", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid character '–' (U+2013) (<unknown>, line 9)"}
+{"id": "rl_task_00027", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid syntax (<unknown>, line 1)"}
+{"id": "rl_task_00024", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: unterminated string literal (detected at line 8) (<unknown>, line 8)"}
+{"id": "rl_task_00028", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid syntax (<unknown>, line 1)"}
+{"id": "rl_task_00014", "exec_reward": 0.0, "all_cases_passed": false, "passed_cases": 0, "total_cases": 0, "error": "SyntaxError: invalid character '≤' (U+2264) (<unknown>, line 1)"}
+{"id": "rl_task_00029", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00041", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
+{"id": "rl_task_00045", "exec_reward": 1.0, "all_cases_passed": true, "passed_cases": 15, "total_cases": 15}
